@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1020"><meta name="description" content="Strategic Planning MCQ practice platform">
+  <title>Strategic Planning Test Bank</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <main class="shell">
+    <header class="topbar">
+      <a class="brand" href="#" id="homeLink"><span class="brand-mark">SP</span><span class="brand-name">Strategic Planning <b>Test Bank</b></span></a>
+      <div class="top-actions"><span class="platform-tag">MCQ PRACTICE PLATFORM</span><button id="themeBtn" class="icon-btn" aria-label="Toggle theme" title="Toggle theme">☼</button></div>
+    </header>
+
+    <section id="startScreen" class="screen">
+      <div class="hero panel">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="pulse"></span> YOUR PERSONAL PRACTICE SPACE</div>
+          <h1>Learn it.<br><span>Test it. Master it.</span></h1>
+          <p class="hero-desc">A focused space to practice Strategic Planning, track your progress, and turn what you know into what you can prove.</p>
+          <div class="hero-metrics">
+            <div class="metric"><strong id="totalCount">148</strong><span>Questions</span></div>
+            <div class="metric"><strong>MCQ</strong><span>Question format</span></div>
+            <div class="metric"><strong>100%</strong><span>Free practice</span></div>
+          </div>
+        </div>
+        <div class="hero-art" aria-hidden="true"><div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="orbit-core"><span>SP</span></div><div class="float-card float-top">✦ <span>Practice</span></div><div class="float-card float-bottom">✓ <span>Progress</span></div></div>
+      </div>
+
+      <div class="section-heading"><div><div class="eyebrow">CHOOSE YOUR SESSION</div><h2>How would you like to practice?</h2><p>Pick a mode and start whenever you're ready.</p></div></div>
+      <div class="mode-grid">
+        <article class="mode-card featured-mode"><div class="mode-icon">▤</div><div class="mode-kicker">COMPLETE QUESTION BANK</div><h3>Full test</h3><p>Go through all 148 questions in their original order.</p><div class="mode-bottom"><span>148 questions · In order</span><button id="startBtn" class="primary">Start full test <span>→</span></button></div></article>
+        <article class="mode-card"><div class="mode-icon purple">⤨</div><div class="mode-kicker">QUICK PRACTICE</div><h3>Random practice</h3><p>Build a fresh session with a random selection from the question bank.</p><label class="select-label" for="randomCount">Number of questions</label><select id="randomCount"><option value="10">10 questions</option><option value="20" selected>20 questions</option><option value="30">30 questions</option><option value="50">50 questions</option></select><div class="mode-bottom"><span>Random selection · Mixed</span><button id="randomBtn" class="secondary-btn">Start random test <span>→</span></button></div></article>
+      </div>
+      <div class="resume-card hidden" id="resumeCard"><div class="resume-icon">↗</div><div><strong>Pick up where you left off</strong><p id="resumeText">You have an unfinished session.</p></div><button id="resumeBtn" class="secondary-btn">Resume session →</button><button id="discardBtn" class="quiet-btn">Discard</button></div>
+      <div class="features-row"><div><span class="feature-symbol">◷</span><span><b>Track your time</b><small>See how long you spend</small></span></div><div><span class="feature-symbol">⚑</span><span><b>Save questions</b><small>Mark questions to revisit</small></span></div><div><span class="feature-symbol">▣</span><span><b>Review your work</b><small>Learn from every attempt</small></span></div></div>
+    </section>
+
+    <section id="quizScreen" class="screen hidden">
+      <div class="quiz-toolbar"><button id="quitBtn" class="quiet-btn">← Exit session</button><div class="quiz-tools"><span class="session-chip" id="modeLabel">FULL TEST</span><span class="timer-chip">◷ <b id="timer">00:00</b></span></div></div>
+      <div class="quiz-layout">
+        <section class="panel question-panel">
+          <div class="progress-top"><div><span class="eyebrow">YOUR PROGRESS</span><div class="progress-caption" id="progressText">Question 1 of 148</div></div><div class="progress-number" id="progressPct">1%</div></div>
+          <div class="progress-track"><span id="progressBar"></span></div>
+          <div class="question-meta"><span id="qNumber">QUESTION 1</span><span id="answeredCount">0 answered</span></div>
+          <h2 id="questionText" class="question-text"></h2>
+          <div id="options" class="options"></div>
+          <div class="question-footer"><button id="bookmarkBtn" class="bookmark-btn">☆ <span>Mark for review</span></button><span class="keyboard-hint">Tip: use ← → to navigate</span></div>
+          <div class="quiz-actions"><button id="prevBtn" class="secondary-btn">← Previous</button><button id="nextBtn" class="primary">Next question <span>→</span></button></div>
+          <button id="submitBtn" class="submit-btn">Submit session</button>
+        </section>
+        <aside class="panel navigator-panel"><div class="navigator-head"><div><span class="eyebrow">QUESTION MAP</span><h3>Navigate</h3></div><span id="navCount" class="nav-count">1 / 148</span></div><div class="legend"><span><i class="legend-dot done"></i>Answered</span><span><i class="legend-dot flagged"></i>Review</span><span><i class="legend-dot"></i>Not answered</span></div><div id="questionNav" class="question-nav"></div><div class="nav-summary"><div><span class="summary-dot done"></span><span>Answered</span><b id="navAnswered">0</b></div><div><span class="summary-dot flagged"></span><span>For review</span><b id="navFlagged">0</b></div><div><span class="summary-dot"></span><span>Remaining</span><b id="navRemaining">148</b></div></div></aside>
+      </div>
+    </section>
+
+    <section id="resultScreen" class="screen hidden"><div class="panel result-panel"><div class="eyebrow">SESSION COMPLETED</div><h1>Here's how you did.</h1><p class="result-intro" id="resultIntro">Every attempt is progress. Review your answers to learn more.</p><div class="score-ring" id="scoreRing"><div><strong id="score">0%</strong><small>Final score</small></div></div><div class="result-stats"><div><strong id="correctCount">0</strong><small>Correct</small></div><div><strong id="wrongCount">0</strong><small>Incorrect</small></div><div><strong id="unansweredCount">0</strong><small>Unanswered</small></div><div><strong id="timeTaken">00:00</strong><small>Time taken</small></div></div><div class="result-actions"><button id="reviewBtn" class="secondary-btn">Review answers</button><button id="retryBtn" class="primary">Try another session <span>↻</span></button></div></div></section>
+
+    <section id="reviewScreen" class="screen hidden"><div class="panel review-panel"><div class="review-head"><div><div class="eyebrow">LEARN FROM YOUR ATTEMPT</div><h2>Answer review</h2><p>Compare your answers with the correct ones.</p></div><button id="backResultBtn" class="quiet-btn">← Results</button></div><div class="review-filters"><button class="filter-btn active" data-filter="all">All questions</button><button class="filter-btn" data-filter="incorrect">Incorrect</button><button class="filter-btn" data-filter="unanswered">Unanswered</button><button class="filter-btn" data-filter="flagged">For review</button></div><div id="reviewList"></div><button id="retryFromReview" class="primary full">Start a new session ↻</button></div></section>
+    <footer><span>Strategic Planning Test Bank</span><span>Built for focused learning</span></footer>
+  </main>
+  <script src="script.js"></script>
+</body></html>
